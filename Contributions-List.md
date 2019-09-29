@@ -15,6 +15,7 @@
 
 ### Identity Working Group
 * Copyedit white paper
+* Copyedit provenance white paper
 
 ### Public Sector SIG
 * Grants Management portion of white paper
