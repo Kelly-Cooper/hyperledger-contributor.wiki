@@ -1,1 +1,1 @@
-Welcome to the hyperledger-contributor wiki!
+This wiki notes Hyperledger contributions and works in progress. 
